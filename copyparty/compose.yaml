@@ -1,7 +1,7 @@
 
 services:
   copyparty:
-    image: copyparty/ac:1.20.28
+    image: copyparty/ac:1.20.29
     container_name: copyparty
     user: "1000:107"
     command:
